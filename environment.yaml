@@ -1,0 +1,9 @@
+name: bfm_venv
+channels:
+  - defaults
+dependencies:
+  - python=3.10.9
+  - pandas=1.5.3
+  - numpy=1.23.5
+  - pyyaml=6.0
+  - openpyxl=3.0.10

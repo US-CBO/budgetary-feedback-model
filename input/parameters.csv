@@ -1,0 +1,17 @@
+﻿Parameter,Value
+ind_fy_wt,0.75
+cg_fy_wt,0.45
+fica_fy_wt,0.75
+seca_fy_wt,0.36
+corp_fy_wt,0.64
+duties_fy_wt,0.74
+pension_fy_wt,0.7
+delta_eitc_fy_wt,0.03
+delta_childtc_fy_wt,0
+delta_aotc_fy_wt,0
+medicare_inf_lswp_wt,0.75
+medicare_inf_cpiu_wt,0.25
+cboawba,470.6
+pgdp_wt,0.8
+socfica_off,0.78
+socsec_off,0.75

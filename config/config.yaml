@@ -1,0 +1,36 @@
+#Purpose: This code contains the inputs needed to run the BFM, including file names and paths.
+
+spec:
+  # ===========================================================================
+  #                           File Names and Paths
+  # ===========================================================================
+  input_dir: input
+  output_dir: output
+  output_name: default_run
+
+  input_files:
+    conv_deficit: conv_deficit
+    parameters: parameters
+    budget_baseline: budget_baseline
+    rules_of_thumb: rules_of_thumb
+    econ_baseline: econ_baseline
+    alternative_economics: alternative_economics
+
+  # ===========================================================================
+  #                           BFM Run Specifications
+  # ===========================================================================
+  toggle_net_int_opt: 0                     # =1 disables rate effects on existing debt and indexed securities (debt service from new borrowing is still included)
+  toggle_disc_on: 1                         # =1 means that changes in discretionary spending occur, =0 means they are turned off. Sometimes toggle_disc_on is set to 0 to prevent the spillover effects from discretionary spending to deficits and debt.
+  toggle_conv_deficit: 1                    # =1 means that the conventional primary deficit delta is included in the dynamic net interest costs
+
+  # ===========================================================================
+  #                              Years and Dates
+  # ===========================================================================
+  start_year: 2026                          # Start year of the baseline projection period
+  n_project: 10                             # Number of periods BFM projects from start_year (not including start_year)
+  n_lags: 31                                # Number of periods back we want to include in our arrays to allow for lags (2 ==> 2 years worth of lags)
+  n_hist_output: 1                          # Number of historical periods to include in the output tables (periods prior to start_year)
+
+# ===========================================================================
+#                                      END
+# ===========================================================================
